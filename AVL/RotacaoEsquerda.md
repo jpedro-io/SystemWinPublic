@@ -7,6 +7,12 @@ Salve o filho que subirá e a subárvore intermediária T2 antes de mexer nas re
 
 ## Código
 
+> ⚠️ **ANTES DE USAR ESTE CÓDIGO**
+> **Não esqueça de retirar os comentários didáticos do modelo**, inclusive `// 👉 TROQUE AQUI` e os avisos. Se forem exigidos comentários na resposta, escreva os seus, explicando a lógica que você compreendeu.
+> **Adapte o exemplo à sua solução, não copie apenas os nomes do modelo.** Exemplos deste trecho: `t2` → `subarvoreCentral`; `nova` → `novaRaiz`; `n` → `noAtual`. Ao renomear, ajuste declarações e usos de forma consistente; a intenção é deixar a solução clara e refletir sua compreensão, não apenas fazer alterações superficiais.
+> **Textos e outros detalhes:** mensagens e rótulos de apresentação podem ser personalizados quando o formato de saída for livre. Se acrescentar mensagens próprias, escreva o texto com suas palavras, desde que a questão não exija uma saída literal.
+> **Preserve o contrato da questão:** não mude nomes de classes/métodos fornecidos, assinaturas exigidas, getters, retornos, chaves, posições, regras de comparação ou códigos como `"PRE"`, `"EM"` e `"POS"` sem adaptar corretamente toda a lógica. Os comentários de cada linha continuam mostrando as mudanças específicas permitidas pelo enunciado.
+
 ```java
 // 👉 TROQUE AQUI: ArvoreAVL é o nome da classe; use o da questão e ajuste também seus construtores.
 public class ArvoreAVL {
@@ -56,6 +62,12 @@ Antes: b com D=c; c tem E=T2 e D=T1; b tem E=T3. Depois: c com E=b e D=T1; b tem
 ### Versão sem campos de pai/altura
 
 Se `NoTriplo` guardar somente os filhos, a ligação com T0 fica a cargo de quem chama. Não copie esta versão se também precisar manter referências de pai.
+
+> ⚠️ **ANTES DE USAR ESTE CÓDIGO**
+> **Não esqueça de retirar os comentários didáticos do modelo**, inclusive `// 👉 TROQUE AQUI` e os avisos. Se forem exigidos comentários na resposta, escreva os seus, explicando a lógica que você compreendeu.
+> **Adapte o exemplo à sua solução, não copie apenas os nomes do modelo.** Exemplos deste trecho: `t2` → `subarvoreCentral`; `b` → `noB`. Ao renomear, ajuste declarações e usos de forma consistente; a intenção é deixar a solução clara e refletir sua compreensão, não apenas fazer alterações superficiais.
+> **Textos e outros detalhes:** mensagens e rótulos de apresentação podem ser personalizados quando o formato de saída for livre. Se acrescentar mensagens próprias, escreva o texto com suas palavras, desde que a questão não exija uma saída literal.
+> **Preserve o contrato da questão:** não mude nomes de classes/métodos fornecidos, assinaturas exigidas, getters, retornos, chaves, posições, regras de comparação ou códigos como `"PRE"`, `"EM"` e `"POS"` sem adaptar corretamente toda a lógica. Os comentários de cada linha continuam mostrando as mudanças específicas permitidas pelo enunciado.
 
 ```java
 // 👉 TROQUE AQUI: nome rotacaoEsquerda e parâmetros devem coincidir com a assinatura pedida.

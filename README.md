@@ -2,6 +2,12 @@
 
 Material de consulta organizado **por conteúdo e tipo de questão**, no mesmo estilo das fichas da unidade anterior. Os exemplos mostram a lógica, o código, os cuidados e os pontos que devem ser adaptados quando o enunciado muda.
 
+## Guia visual
+
+![Guia visual do projeto](guia.png)
+
+A imagem `guia.png`, na raiz, resume as pastas e mostra como acessar os quatro textos por `Documentos/index.html`.
+
 ## Importar pelo terminal — salvar em Downloads
 
 Os comandos abaixo baixam o repositório para **`Downloads/SystemWinPublic`**, em vez de usar a pasta em que o terminal foi aberto. Não é necessário editar o nome do usuário do computador. É preciso ter o **Git instalado** e acesso à internet para a primeira importação.
@@ -53,6 +59,7 @@ Também é possível baixar o ZIP e extrair a pasta em Downloads, sem usar Git.
 ```text
 SystemWinPublic/
 ├── README.md
+├── guia.png            resumo visual das pastas e dos documentos
 ├── ABB/                construção, percursos, remoções e seleção de grupos
 ├── AVL/                balanceamento, rotações, altura e contagens
 ├── ArvoreB/            ordem, inserção, divisão, empréstimo e fusão
@@ -62,15 +69,15 @@ SystemWinPublic/
 └── Documentos/         textos institucionais em HTML, com pesquisa
 ```
 
-**Apenas este README fica como arquivo na raiz.** O pacote contém 25 fichas `.md` e 5 arquivos `.html` (quatro documentos e o índice). Não há provas originais, PDFs, resoluções separadas por variante, pasta de códigos Java, arquivos compilados ou scripts de geração.
+**Os únicos arquivos na raiz são `README.md` e `guia.png`.** O pacote contém 25 fichas `.md`, 5 arquivos `.html` (quatro documentos e o índice) e a imagem do guia. Não há provas originais, PDFs, resoluções separadas por variante, pasta de códigos Java, arquivos compilados ou scripts de geração.
 
 ## Como usar as fichas
 
 1. Identifique a estrutura e a operação pedidas no enunciado.
 2. Abra a ficha correspondente na tabela abaixo, em um editor de texto ou leitor de Markdown.
-3. Leia o resumo da lógica e o exemplo antes de adaptar o código.
+3. Leia o resumo da lógica, o exemplo e o alerta **“ANTES DE USAR ESTE CÓDIGO”** antes de adaptar o trecho. O alerta indica nomes de variáveis e textos que podem ser personalizados sem alterar a operação.
 4. Siga os comentários **`// 👉 TROQUE AQUI:`** para trocar nomes de classes, objetos, nós, métodos, atributos e condições.
-5. Confira os avisos **`// ⚠️ NÃO ESQUEÇA:`**, especialmente sobre preservação de dados, referências de pai e atualização da raiz.
+5. Confira os avisos **`// ⚠️ NÃO ESQUEÇA:`**, especialmente sobre preservação de dados, referências de pai e atualização da raiz. Antes de usar como resposta, retire os comentários didáticos do modelo; se a atividade exigir comentários, produza suas próprias explicações. Personalizar nomes não substitui compreender e desenvolver a solução, e os elementos obrigatórios do enunciado devem ser mantidos.
 6. Quando houver uma seção **“Base completa do exemplo”**, ela contém a estrutura e os auxiliares no próprio Markdown, sem depender de arquivos externos. Abra o bloco recolhível para consultar. Se o professor já fornecer a estrutura, aproveite apenas os métodos pedidos.
 
 Os exemplos não exigem executar nada para serem consultados. Para testar uma base completa, copie o bloco Java para um arquivo com o nome da classe pública e compile com JDK 11 ou superior. Isso é opcional; não é necessário instalar Java para abrir as fichas ou os HTMLs.

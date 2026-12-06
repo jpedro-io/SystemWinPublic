@@ -7,6 +7,12 @@ Capture os dois alvos na pós-ordem original. Remova na ordem citada com o maior
 
 ## Código
 
+> ⚠️ **ANTES DE USAR ESTE CÓDIGO**
+> **Não esqueça de retirar os comentários didáticos do modelo**, inclusive `// 👉 TROQUE AQUI` e os avisos. Se forem exigidos comentários na resposta, escreva os seus, explicando a lógica que você compreendeu.
+> **Adapte o exemplo à sua solução, não copie apenas os nomes do modelo.** Exemplos deste trecho: `n` → `noAtual`; `valor` → `chaveInformada`; `filho` → `noFilho`. Ao renomear, ajuste declarações e usos de forma consistente; a intenção é deixar a solução clara e refletir sua compreensão, não apenas fazer alterações superficiais.
+> **Textos e outros detalhes:** mensagens e rótulos de apresentação podem ser personalizados quando o formato de saída for livre. Se acrescentar mensagens próprias, escreva o texto com suas palavras, desde que a questão não exija uma saída literal.
+> **Preserve o contrato da questão:** não mude nomes de classes/métodos fornecidos, assinaturas exigidas, getters, retornos, chaves, posições, regras de comparação ou códigos como `"PRE"`, `"EM"` e `"POS"` sem adaptar corretamente toda a lógica. Os comentários de cada linha continuam mostrando as mudanças específicas permitidas pelo enunciado.
+
 ```java
 // 👉 TROQUE AQUI: nome apagar e parâmetros devem coincidir com a assinatura pedida.
 public void apagar(int valor, boolean sucessor) {
@@ -40,6 +46,12 @@ private NoTriplo remover(NoTriplo n, int valor, boolean sucessor) {
 ## Exemplo / passo a passo
 
 Sequência de uso:
+> ⚠️ **ANTES DE USAR ESTE CÓDIGO**
+> **Não esqueça de retirar os comentários didáticos do modelo**, inclusive `// 👉 TROQUE AQUI` e os avisos. Se forem exigidos comentários na resposta, escreva os seus, explicando a lógica que você compreendeu.
+> **Adapte o exemplo à sua solução, não copie apenas os nomes do modelo.** Exemplos deste trecho: `valor` → `chaveInformada`; `alvos` → `chavesSelecionadas`. Ao renomear, ajuste declarações e usos de forma consistente; a intenção é deixar a solução clara e refletir sua compreensão, não apenas fazer alterações superficiais.
+> **Textos e outros detalhes:** mensagens e rótulos de apresentação podem ser personalizados quando o formato de saída for livre. Se acrescentar mensagens próprias, escreva o texto com suas palavras, desde que a questão não exija uma saída literal.
+> **Preserve o contrato da questão:** não mude nomes de classes/métodos fornecidos, assinaturas exigidas, getters, retornos, chaves, posições, regras de comparação ou códigos como `"PRE"`, `"EM"` e `"POS"` sem adaptar corretamente toda a lógica. Os comentários de cada linha continuam mostrando as mudanças específicas permitidas pelo enunciado.
+
 ```java
 // 👉 TROQUE AQUI: nomes dos objetos, método e condição indicados pelo enunciado; não altere a lógica de ponteiros.
 List<Integer> origem = arvore.percurso("POS");
@@ -69,6 +81,12 @@ O trecho principal acima mostra a lógica da operação. Se quiser testar sem ne
 
 <details>
 <summary>Abrir implementação completa e adaptável</summary>
+
+> ⚠️ **ANTES DE USAR ESTE CÓDIGO**
+> **Não esqueça de retirar os comentários didáticos do modelo**, inclusive `// 👉 TROQUE AQUI` e os avisos. Se forem exigidos comentários na resposta, escreva os seus, explicando a lógica que você compreendeu.
+> **Adapte o exemplo à sua solução, não copie apenas os nomes do modelo.** Exemplos deste trecho: `saida` → `valoresVisitados`; `paiAntigo` → `paiOriginal`; `t2` → `subarvoreCentral`. Ao renomear, ajuste declarações e usos de forma consistente; a intenção é deixar a solução clara e refletir sua compreensão, não apenas fazer alterações superficiais.
+> **Textos e outros detalhes:** mensagens e rótulos de apresentação podem ser personalizados quando o formato de saída for livre. Se acrescentar mensagens próprias, escreva o texto com suas palavras, desde que a questão não exija uma saída literal.
+> **Preserve o contrato da questão:** não mude nomes de classes/métodos fornecidos, assinaturas exigidas, getters, retornos, chaves, posições, regras de comparação ou códigos como `"PRE"`, `"EM"` e `"POS"` sem adaptar corretamente toda a lógica. Os comentários de cada linha continuam mostrando as mudanças específicas permitidas pelo enunciado.
 
 ```java
 import java.util.*;

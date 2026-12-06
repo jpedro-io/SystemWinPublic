@@ -7,6 +7,12 @@ Dados ficam nas folhas, em ordem e encadeados. Internos guardam separadores para
 
 ## Código
 
+> ⚠️ **ANTES DE USAR ESTE CÓDIGO**
+> **Não esqueça de retirar os comentários didáticos do modelo**, inclusive `// 👉 TROQUE AQUI` e os avisos. Se forem exigidos comentários na resposta, escreva os seus, explicando a lógica que você compreendeu.
+> **Adapte o exemplo à sua solução, não copie apenas os nomes do modelo.** Exemplos deste trecho: `x` → `chaveAtual`. Ao renomear, ajuste declarações e usos de forma consistente; a intenção é deixar a solução clara e refletir sua compreensão, não apenas fazer alterações superficiais.
+> **Textos e outros detalhes:** mensagens e rótulos de apresentação podem ser personalizados quando o formato de saída for livre. Se acrescentar mensagens próprias, escreva o texto com suas palavras, desde que a questão não exija uma saída literal.
+> **Preserve o contrato da questão:** não mude nomes de classes/métodos fornecidos, assinaturas exigidas, getters, retornos, chaves, posições, regras de comparação ou códigos como `"PRE"`, `"EM"` e `"POS"` sem adaptar corretamente toda a lógica. Os comentários de cada linha continuam mostrando as mudanças específicas permitidas pelo enunciado.
+
 ```java
 // 👉 TROQUE AQUI: classe instanciada e dados de exemplo; preserve a ordem de inserção da questão.
 ArvoreBMais arvore = new ArvoreBMais(3);
@@ -44,6 +50,12 @@ O trecho principal acima mostra a lógica da operação. Se quiser testar sem ne
 
 <details>
 <summary>Abrir implementação completa e adaptável</summary>
+
+> ⚠️ **ANTES DE USAR ESTE CÓDIGO**
+> **Não esqueça de retirar os comentários didáticos do modelo**, inclusive `// 👉 TROQUE AQUI` e os avisos. Se forem exigidos comentários na resposta, escreva os seus, explicando a lógica que você compreendeu.
+> **Adapte o exemplo à sua solução, não copie apenas os nomes do modelo.** Exemplos deste trecho: `dados` → `valoresEntrada`; `nova` → `novaRaiz`; `n` → `noAtual`. Ao renomear, ajuste declarações e usos de forma consistente; a intenção é deixar a solução clara e refletir sua compreensão, não apenas fazer alterações superficiais.
+> **Textos e outros detalhes:** mensagens e rótulos de apresentação podem ser personalizados quando o formato de saída for livre. Neste trecho, a mensagem `"Ordem >= 3"` pode ser reescrita se o enunciado não fixar o texto da saída.
+> **Preserve o contrato da questão:** não mude nomes de classes/métodos fornecidos, assinaturas exigidas, getters, retornos, chaves, posições, regras de comparação ou códigos como `"PRE"`, `"EM"` e `"POS"` sem adaptar corretamente toda a lógica. Os comentários de cada linha continuam mostrando as mudanças específicas permitidas pelo enunciado.
 
 ```java
 import java.util.*;

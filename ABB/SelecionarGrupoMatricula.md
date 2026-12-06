@@ -11,6 +11,12 @@ A questão pode definir uma fórmula diferente para cada operação. Calcule cad
 
 ## Código
 
+> ⚠️ **ANTES DE USAR ESTE CÓDIGO**
+> **Não esqueça de retirar os comentários didáticos do modelo**, inclusive `// 👉 TROQUE AQUI` e os avisos. Se forem exigidos comentários na resposta, escreva os seus, explicando a lógica que você compreendeu.
+> **Adapte o exemplo à sua solução, não copie apenas os nomes do modelo.** Exemplos deste trecho: `i` → `indiceAtual`. Ao renomear, ajuste declarações e usos de forma consistente; a intenção é deixar a solução clara e refletir sua compreensão, não apenas fazer alterações superficiais.
+> **Textos e outros detalhes:** mensagens e rótulos de apresentação podem ser personalizados quando o formato de saída for livre. Neste trecho, a mensagem `"Matrícula com pelo menos 3 dígitos e deslocamento 0..19"` pode ser reescrita se o enunciado não fixar o texto da saída.
+> **Preserve o contrato da questão:** não mude nomes de classes/métodos fornecidos, assinaturas exigidas, getters, retornos, chaves, posições, regras de comparação ou códigos como `"PRE"`, `"EM"` e `"POS"` sem adaptar corretamente toda a lógica. Os comentários de cada linha continuam mostrando as mudanças específicas permitidas pelo enunciado.
+
 ```java
 /** Calcula grupos de dados sem overflow no produto; adapte as fórmulas ao enunciado. */
 // 👉 TROQUE AQUI: SelecionarGrupo é o nome da classe; use o da questão e ajuste também seus construtores.
