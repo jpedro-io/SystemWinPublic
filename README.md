@@ -34,13 +34,6 @@ git clone https://github.com/jpedro-io/SystemWinPublic.git "$downloads/SystemWin
 
 Se disponível, o comando respeita a pasta de downloads configurada no sistema, mesmo com outro nome ou localização. Caso contrário, usa `Downloads` na pasta pessoal.
 
-### macOS — Terminal
-
-```bash
-mkdir -p "$HOME/Downloads"
-git clone https://github.com/jpedro-io/SystemWinPublic.git "$HOME/Downloads/SystemWinPublic" && cd "$HOME/Downloads/SystemWinPublic"
-```
-
 ### Depois de importar
 
 Abra a pasta **Downloads → SystemWinPublic**. Para acessar **todos os quatro documentos**, abra **`Documentos/index.html`** no navegador. As fichas de código ficam nas pastas por conteúdo e podem ser lidas em um editor de texto ou de Markdown.
@@ -176,9 +169,6 @@ Start-Process .\Documentos\index.html
 ```bash
 # Linux
 xdg-open Documentos/index.html
-
-# macOS
-open Documentos/index.html
 ```
 
 ### Tratamento dos PDFs
