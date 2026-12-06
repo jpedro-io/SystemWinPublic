@@ -2,27 +2,63 @@
 
 Material de consulta organizado **por conteúdo e tipo de questão**, no mesmo estilo das fichas da unidade anterior. Os exemplos mostram a lógica, o código, os cuidados e os pontos que devem ser adaptados quando o enunciado muda.
 
-## Importar pelo terminal
+## Importar pelo terminal — salvar em Downloads
 
-Repositório: **https://github.com/jpedro-io/SystemWinPublic**. Para importar o material pelo terminal, use:
+Os comandos abaixo baixam o repositório para **`Downloads/SystemWinPublic`**, em vez de usar a pasta em que o terminal foi aberto. Não é necessário editar o nome do usuário do computador. É preciso ter o **Git instalado** e acesso à internet para a primeira importação.
 
-```bash
-git clone https://github.com/jpedro-io/SystemWinPublic.git
-cd SystemWinPublic
+Repositório: **https://github.com/jpedro-io/SystemWinPublic**.
+
+### Windows — PowerShell (recomendado)
+
+Abra o **PowerShell** e cole:
+
+```powershell
+$downloads = (New-Object -ComObject Shell.Application).NameSpace('shell:Downloads').Self.Path
+$destino = Join-Path $downloads 'SystemWinPublic'
+git clone https://github.com/jpedro-io/SystemWinPublic.git "$destino"
+if ($LASTEXITCODE -eq 0) { Set-Location $destino }
 ```
 
-Para atualizar uma cópia já importada, entre na pasta do projeto e execute:
+O Windows informa a localização real de Downloads, inclusive se ela tiver sido movida para outro disco ou local. O material ficará na subpasta **`SystemWinPublic`**, sem substituir os outros arquivos de Downloads. Esse bloco é para PowerShell, não para o Prompt de Comando (CMD).
+
+### Linux — terminal
+
+```bash
+downloads="$(xdg-user-dir DOWNLOAD 2>/dev/null || true)"
+if [ -z "$downloads" ] || [ "$downloads" = "$HOME" ]; then
+  downloads="$HOME/Downloads"
+fi
+mkdir -p "$downloads"
+git clone https://github.com/jpedro-io/SystemWinPublic.git "$downloads/SystemWinPublic" && cd "$downloads/SystemWinPublic"
+```
+
+Se disponível, o comando respeita a pasta de downloads configurada no sistema, mesmo com outro nome ou localização. Caso contrário, usa `Downloads` na pasta pessoal.
+
+### macOS — Terminal
+
+```bash
+mkdir -p "$HOME/Downloads"
+git clone https://github.com/jpedro-io/SystemWinPublic.git "$HOME/Downloads/SystemWinPublic" && cd "$HOME/Downloads/SystemWinPublic"
+```
+
+### Depois de importar
+
+Abra a pasta **Downloads → SystemWinPublic**. Para acessar **todos os quatro documentos**, abra **`Documentos/index.html`** no navegador. As fichas de código ficam nas pastas por conteúdo e podem ser lidas em um editor de texto ou de Markdown.
+
+**Já importou uma vez?** Não execute `git clone` novamente na mesma pasta. Entre na cópia existente pelo terminal e execute:
 
 ```bash
 git pull
 ```
 
-Também é possível baixar o ZIP e extrair a pasta, sem usar Git.
+O Git não sobrescreve uma pasta de destino já preenchida ao tentar clonar. Se já existir uma pasta chamada `SystemWinPublic` com outros arquivos, escolha outro nome de destino ou outra pasta, sem apagar seu conteúdo.
+
+Também é possível baixar o ZIP e extrair a pasta em Downloads, sem usar Git.
 
 ## Organização
 
 ```text
-ProvaEd_Unidade3/
+SystemWinPublic/
 ├── README.md
 ├── ABB/                construção, percursos, remoções e seleção de grupos
 ├── AVL/                balanceamento, rotações, altura e contagens
